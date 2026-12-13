@@ -1,0 +1,328 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T06:29:32+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T06:29:32+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002101 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002101 --output ./derivatives bash './code/run.sh' '.' '002101' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002101/draft/dandiset.yaml?versionId=yMCrUmRUgl39Cy1hU1CViu1jwwBOTf7N'"...
+2026-12-13T06:29:32+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002101 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD347/sub-BD347_ses-Sncg-IHK-347-401_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD354/sub-BD354_ses-Sncg-IHK-354-390_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD354/sub-BD354_ses-Sncg-IHK-354-391_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD354/sub-BD354_ses-Sncg-IHK-354-393_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD347/sub-BD347_ses-Sncg-IHK-347-462_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD355/sub-BD355_ses-Sncg-IHK-355-391_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-733_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD308/sub-BD308_ses-Sncg-IHK-308-572_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD308/sub-BD308_ses-Sncg-IHK-308-621_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-734_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD308/sub-BD308_ses-Sncg-IHK-308-622_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-741_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-750_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-761_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-751_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-990_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-980_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD472/sub-BD472_ses-sncg-472-590_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD466/sub-BD466_ses-sncg-466-981_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD472/sub-BD472_ses-sncg-472-591_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-17-baseline-AE3-238_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD472/sub-BD472_ses-sncg-472-621_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-27-LFP-AE-337_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-27-LFP-AE-339_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD472/sub-BD472_ses-sncg-472-781_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-27-LFP-AE-340_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BD472/sub-BD472_ses-sncg-472-771_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-22-LFP-AE-400_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-11-LFP-AE-264_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-22-LFP-AE-401_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-24-JZL-Baseline-277_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-29-VEH-baseline-282_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-22-LFP-AE-402_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-24-JZL-Baseline-278_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-06-KA-baseline-127_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-06-KA-baseline-126_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-09-PlaceField-087_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-147_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-09-PlaceField-088_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-170_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-169_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-171_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-14-placefield-1756_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-14-placefield-1760_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-149_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-148_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-150_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-151_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-152_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-224_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-225_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-226_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-228_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-230_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-015_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-016_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-017_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-018_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-019_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-141_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-143_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-144_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-146_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-145_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-149_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-150_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-152_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-155_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-154_behavior+ecephys+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-059_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-058_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-060_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-061_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-062_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-063_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-079_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-078_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-081_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-082_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-080_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-065_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-067_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-069_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-070_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-084_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-085_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-083_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-064_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-087_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-088_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-089_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-108_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-110_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-109_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-112_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-111_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-116_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-117_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-118_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-119_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-120_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-241_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-242_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-243_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-244_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-245_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-233_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-235_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-236_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-237_behavior+ogen+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/002101/sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-234_behavior+ogen+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 111)
+Registered 111 of 111 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002101 (--missing-file-content=stream, -J 8) ===
+2026-12-13 06:29:41,334 [    INFO] Validating 111 files
+2026-12-13 06:29:56,669 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:57,033 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:57,183 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:57,261 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:57,913 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:58,178 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:58,504 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:58,526 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:59,528 [    INFO] [1/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-17-baseline-AE3-238_behavior+ophys.nwb: OK
+2026-12-13 06:29:59,744 [    INFO] [2/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-29-VEH-baseline-282_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:29:59,991 [    INFO] [3/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-27-LFP-AE-339_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:00,602 [    INFO] [4/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-27-LFP-AE-340_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:01,350 [    INFO] [5/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-22-LFP-AE-400_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:01,381 [    INFO] [6/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-22-LFP-AE-402_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:01,542 [    INFO] [7/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-08-27-LFP-AE-337_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:01,823 [    INFO] [8/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-11-LFP-AE-264_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:06,420 [    INFO] [9/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-24-JZL-Baseline-278_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:06,545 [    INFO] [10/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-24-JZL-Baseline-277_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:08,073 [    INFO] [11/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-117_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:08,232 [    INFO] [12/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-111_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:08,600 [    INFO] [13/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-108_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:09,059 [    INFO] [14/111] sub-BL6-145/sub-BL6-145_ses-BL6-145-2026-09-22-LFP-AE-401_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:09,790 [    INFO] [15/111] sub-BD347/sub-BD347_ses-Sncg-IHK-347-462_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:10,155 [    INFO] [16/111] sub-BD347/sub-BD347_ses-Sncg-IHK-347-401_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:13,113 [    INFO] [17/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-118_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:13,355 [    INFO] [18/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-112_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:14,180 [    INFO] [19/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-120_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:15,042 [    INFO] [20/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-109_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:16,560 [    INFO] [21/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-119_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:16,675 [    INFO] [22/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-07-CRISPR-opto-WIN-110_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:16,755 [    INFO] [23/111] sub-Sncg251/sub-Sncg251_ses-Sncg251-2026-10-08-CRISPR-opto-vehicle-116_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:19,768 [    INFO] [24/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-088_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:20,948 [    INFO] [25/111] sub-BD308/sub-BD308_ses-Sncg-IHK-308-621_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:21,597 [    INFO] [26/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-084_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:22,796 [    INFO] [27/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-069_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:23,175 [    INFO] [28/111] sub-BD308/sub-BD308_ses-Sncg-IHK-308-622_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:23,288 [    INFO] [29/111] sub-BD308/sub-BD308_ses-Sncg-IHK-308-572_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:23,324 [    INFO] [30/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-064_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:23,757 [    INFO] [31/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-070_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:25,891 [    INFO] [32/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-067_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:27,152 [    INFO] [33/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-085_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:30,343 [    INFO] [34/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-087_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:30,431 [    INFO] [35/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-10-01-CRISPR-opto-vehicle-089_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:30,791 [    INFO] [36/111] sub-Sncg248/sub-Sncg248_ses-Sncg248-2026-09-30-CRISPR-opto-win-065_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:30,991 [    INFO] [37/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-149_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:31,090 [    INFO] [38/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-154_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:31,178 [    INFO] [39/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-145_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:33,246 [    INFO] [40/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-141_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:34,589 [    INFO] [41/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-150_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:37,482 [    INFO] [42/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-152_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:37,964 [    INFO] [43/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-146_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:38,418 [    INFO] [44/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-144_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:38,440 [    INFO] [45/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-13-CRISPR-opto-vehicle-lfp-155_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:38,489 [    INFO] [46/111] sub-Sncg245/sub-Sncg245_ses-Sncg245-2026-10-12-CRISPR-opto-WIN-lfp-143_behavior+ecephys+ogen+ophys.nwb: OK
+2026-12-13 06:30:42,329 [    INFO] [47/111] sub-BD472/sub-BD472_ses-sncg-472-771_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:44,539 [    INFO] [48/111] sub-BD472/sub-BD472_ses-sncg-472-781_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:44,662 [    INFO] [49/111] sub-BD472/sub-BD472_ses-sncg-472-591_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:45,295 [    INFO] [50/111] sub-BD354/sub-BD354_ses-Sncg-IHK-354-390_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:46,019 [    INFO] [51/111] sub-BD354/sub-BD354_ses-Sncg-IHK-354-391_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:46,523 [    INFO] [52/111] sub-BD354/sub-BD354_ses-Sncg-IHK-354-393_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:48,145 [    INFO] [53/111] sub-BD472/sub-BD472_ses-sncg-472-621_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:48,175 [    INFO] [54/111] sub-BD472/sub-BD472_ses-sncg-472-590_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:30:48,771 [    INFO] [55/111] sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-019_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:50,833 [    INFO] [56/111] sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-224_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:51,185 [    INFO] [57/111] sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-018_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:52,160 [    INFO] [58/111] sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-230_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:54,973 [    INFO] [59/111] sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-228_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:55,602 [    INFO] [60/111] sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-017_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:55,768 [    INFO] [61/111] sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-015_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:55,973 [    INFO] [62/111] sub-Sncg243/sub-Sncg243_ses-Snncg243-2026-09-22-opto-vehicle-016_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:56,144 [    INFO] [63/111] sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-226_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:57,422 [    INFO] [64/111] sub-Sncg243/sub-Sncg243_ses-Sncg243-2026-09-23-opto-Win-225_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:30:59,461 [    INFO] [65/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-151_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:01,954 [    INFO] [66/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-148_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:03,007 [    INFO] [67/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-150_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:03,415 [    INFO] [68/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-14-placefield-1756_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:03,926 [    INFO] [69/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-149_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:04,085 [    INFO] [70/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-14-placefield-1760_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:05,513 [    INFO] [71/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-09-PlaceField-087_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:07,334 [    INFO] [72/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-171_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:08,121 [    INFO] [73/111] sub-BL6-58/sub-BL6-58_ses-BL6-58-2026-01-27-placefield-152_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:09,345 [    INFO] [74/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-169_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:14,153 [    INFO] [75/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-06-KA-baseline-127_behavior+ophys.nwb: OK
+2026-12-13 06:31:14,279 [    INFO] [76/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-06-KA-baseline-126_behavior+ophys.nwb: OK
+2026-12-13 06:31:15,440 [    INFO] [77/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-147_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:16,102 [    INFO] [78/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2025-10-09-PlaceField-088_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:16,279 [    INFO] [79/111] sub-BL6-47/sub-BL6-47_ses-BL6-47-2026-01-26-placefield-170_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:17,195 [    INFO] [80/111] sub-BD466/sub-BD466_ses-sncg-466-761_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:18,696 [    INFO] [81/111] sub-BD466/sub-BD466_ses-sncg-466-981_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:18,942 [    INFO] [82/111] sub-BD466/sub-BD466_ses-sncg-466-741_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:24,517 [    INFO] [83/111] sub-BD466/sub-BD466_ses-sncg-466-751_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:24,627 [    INFO] [84/111] sub-BD466/sub-BD466_ses-sncg-466-990_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:24,870 [    INFO] [85/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-233_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:25,394 [    INFO] [86/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-234_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:25,975 [    INFO] [87/111] sub-BD466/sub-BD466_ses-sncg-466-750_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:26,206 [    INFO] [88/111] sub-BD466/sub-BD466_ses-sncg-466-733_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:26,396 [    INFO] [89/111] sub-BD466/sub-BD466_ses-sncg-466-734_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:26,574 [    INFO] [90/111] sub-BD466/sub-BD466_ses-sncg-466-980_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:30,663 [    INFO] [91/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-241_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:31,109 [    INFO] [92/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-243_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:31,214 [    INFO] [93/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-242_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:32,076 [    INFO] [94/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-237_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:32,647 [    INFO] [95/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-236_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:32,797 [    INFO] [96/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-244_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:33,106 [    INFO] [97/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-21-CRISPR-opto-vehicle-lfp-245_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:33,436 [    INFO] [98/111] sub-Sncg253/sub-Sncg253_ses-Sncg253-2026-10-22-CRISPR-opto-WIN-235_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:37,011 [    INFO] [99/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-063_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:37,634 [    INFO] [100/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-082_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:38,073 [    INFO] [101/111] sub-BD355/sub-BD355_ses-Sncg-IHK-355-391_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:31:38,099 [    INFO] [102/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-079_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:38,548 [    INFO] [103/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-080_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:39,081 [    INFO] [104/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-061_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:39,485 [    INFO] [105/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-060_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:39,782 [    INFO] [106/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-062_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:43,285 [    INFO] [107/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-078_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:44,285 [    INFO] [108/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-059_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:44,456 [    INFO] [109/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-09-30-CRISPR-opto-vehicle-058_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:44,817 [    INFO] [110/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-083_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:44,944 [    INFO] [111/111] sub-Sncg246/sub-Sncg246_ses-Sncg246-2026-10-01-CRISPR-opto-win-081_behavior+ogen+ophys.nwb: OK
+2026-12-13 06:31:46,241 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 111
+By severity:
+  INFO: 111
+By validator:
+  dandi: 111
+By standard:
+  DANDI-LAYOUT: 111
+2026-12-13 06:31:46,242 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.29.38Z-4138.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 06:31:47,049 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.31.47Z-29610.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002101/002101/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002101/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T06:31:50+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 002101 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002101 --output ./derivatives bash './code/run.sh' '.' '002101' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002101/draft/dandiset.yaml?versionId=yMCrUmRUgl39Cy1hU1CViu1jwwBOTf7N'
+Log files location: ./logs/duct_
+Wall Clock Time: 137.622 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 1.9 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 172.0 GB
+Memory Peak Percentage: 13.10%
+Memory Average Percentage: 10.79%
+CPU Peak Usage: 424.40%
+Average CPU Usage: 185.23%
+
